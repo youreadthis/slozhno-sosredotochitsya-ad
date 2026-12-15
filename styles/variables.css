@@ -1,9 +1,7 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
-
 :root {
+  color-scheme: dark;
+  --ui-color: #ff0070;
+  --rec-display: block;
   --accent-color: #ff0070;
   --title-color: #db00ff;
   --heading-color: #000028;
