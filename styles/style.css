@@ -117,7 +117,7 @@
 
 .header__title {
   align-self: center;
-  text-shadow: 4px 4px 0 var(--accent-color, #ff0070);
+  text-shadow: 4px 4px 0 var(--title-shadow, #ff0070);
 }
 
 .header__description {
@@ -202,7 +202,7 @@
 }
 
 .footer__title {
-  text-shadow: 2px 2px 0 var(--accent-color, #ff0070);
+  text-shadow: 2px 2px 0 var(--title-shadow, #ff0070);
 }
 
 @media (width >= 768px) {
